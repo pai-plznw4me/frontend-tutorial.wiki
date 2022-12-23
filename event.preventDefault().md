@@ -12,3 +12,5 @@ droppable.ondragover = function (e) {
 ```
 
 
+### reference
+https://stackoverflow.com/questions/30473581/when-to-use-preventdefault-vs-return-false
