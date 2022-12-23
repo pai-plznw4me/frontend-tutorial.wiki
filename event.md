@@ -1,2 +1,2 @@
-- [drag and drop](https://github.com/pai-plznw4me/frontend-tutorial/wiki/Drag-and-drop)
+- [드래그 앤 드랍](https://github.com/pai-plznw4me/frontend-tutorial/wiki/Drag-and-drop)
 - [버블링과 캡쳐링]()
