@@ -3,7 +3,7 @@ event.preventDefault() 는 브라우져의 기본 행동들을 방지한다.
 이런 브라우져의 기본 동작을 막고 싶다면 ```e.preventDefault();``` 을 사용하면 된다.  
 
 ### example
-```
+```javascript
 droppable.ondragover = function (e) {
     e.preventDefault();
     $(this).addClass('hover')
