@@ -2,3 +2,4 @@
 - [버블링과 캡쳐링](https://github.com/pai-plznw4me/frontend-tutorial/wiki/bubbling-and-capturing)
 - [event.preventDefault](https://github.com/pai-plznw4me/frontend-tutorial/wiki/event.preventDefault())
 - [event function `return false`](https://github.com/pai-plznw4me/frontend-tutorial/wiki/event-function-return-false)
+- [dynamic tag event]()
