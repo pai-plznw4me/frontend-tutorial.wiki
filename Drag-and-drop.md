@@ -3,7 +3,7 @@ Drag and Drop api 에 대해 설명 한다.
 ## Index 
 1. div 에 drag and drop event 적용하기
 2. drag and drop events
-
+3. drag and drop 예제
 
 ## 1. div 에 drag and drop event 적용하기
 ### event 적용 방법 1 
@@ -41,5 +41,11 @@ dragleave | 드래그가 끝나서 마우스가 대상 객체의 위에서 벗�
 dragend | 대상 객체를 드래그하다가 마우스 버튼을 놓는 순간 발생함.
 
 
+
+## 3. drag and drop 예제
+https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_ondragover
+
+
 ### Reference
-http://www.tcpschool.com/html/html5_api_dragAndDrop
+- http://www.tcpschool.com/html/html5_api_dragAndDrop
+- https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_ondragover
