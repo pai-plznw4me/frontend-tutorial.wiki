@@ -14,7 +14,7 @@ Drag and Drop api 에 대해 설명 한다.
 ```
 ```javascript
 var droppable = $("#drop")[0];
-droppable.ondragover = function(){
+droppable.ondragover = function(e){ //<- event 인자를 줄수도 있고 안줄수도 있다.
     $(this).addClass('hover')
     return false
 }
@@ -23,6 +23,9 @@ droppable.ondragover = function(){
 ```
 <div id="droptarget" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
 ```
+
+### event 객체 내부 정보
+<img width="947" alt="스크린샷 2022-12-23 오후 3 08 52" src="https://user-images.githubusercontent.com/47386996/209281568-25d94797-e0e2-4adc-a9a3-364dd1e30f58.png">
 
 
 ## 2. drag and drop events
