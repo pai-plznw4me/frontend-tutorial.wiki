@@ -2,3 +2,4 @@
 - [$.map]()
 - [property]()
 - [bubbling-and-capturing](https://github.com/pai-plznw4me/frontend-tutorial/wiki/bubbling-and-capturing)
+- [jquery-selector](https://github.com/pai-plznw4me/frontend-tutorial/wiki/jquery-selector)
