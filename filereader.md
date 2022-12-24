@@ -1,0 +1,2 @@
+- [mozilla](https://developer.mozilla.org/ko/docs/Web/API/FileReader)
+- [blog](https://www.habonyphp.com/2019/03/js-api-filereader.html)
