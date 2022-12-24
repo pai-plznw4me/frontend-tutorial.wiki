@@ -1,2 +1,2 @@
-- [event]()
+- [event](https://github.com/pai-plznw4me/frontend-tutorial/wiki/event)
 - [jquery]()
