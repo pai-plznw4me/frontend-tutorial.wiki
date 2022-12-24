@@ -1,2 +1,4 @@
-# jquery 
-$.map 
+# javascript / jquery 
+- [$.map]()
+- [property]()
+- []
