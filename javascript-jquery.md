@@ -1,4 +1,4 @@
 # javascript / jquery 
 - [$.map]()
 - [property]()
-- [bubbling ]
+- [bubbling ](https://github.com/pai-plznw4me/frontend-tutorial/wiki/bubbling-and-capturing)]
