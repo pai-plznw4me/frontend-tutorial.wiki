@@ -1,1 +1,1 @@
-[ajax with filereader](https://github.com/pai-plznw4me/frontend-tutorial/wiki/filereader)
+[ajax with filereader](https://myhappyman.tistory.com/178)
