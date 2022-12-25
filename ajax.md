@@ -1,0 +1,1 @@
+[ajax with filereader](https://github.com/pai-plznw4me/frontend-tutorial/wiki/filereader)
