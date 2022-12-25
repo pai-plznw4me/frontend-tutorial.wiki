@@ -1,2 +1,3 @@
 - [mozilla](https://developer.mozilla.org/ko/docs/Web/API/FileReader)
 - [blog](https://www.habonyphp.com/2019/03/js-api-filereader.html)
+- [잘 설명된 블로그](https://developer-syubrofo.tistory.com/102)
